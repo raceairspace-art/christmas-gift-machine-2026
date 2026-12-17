@@ -32,3 +32,9 @@ Each personalized card submits its best score automatically to the shared leader
 ## Christmas crew experiment
 
 Use the Christmas crew switch in /admin to enable or remove the five character layers across all cards. Reload open cards after a change. Compare /?crew=on with /?crew=off on the demo without changing the saved setting. The switch controls presentation only. The portrait artwork is a static asset and remains accessible by URL when disabled.
+
+## Published site
+
+The public site is https://christmas-gift-machine-2026.raceairspace.chatgpt.site/ and the admin dashboard is at /admin. The GitHub repository is a source mirror. Pushing here does not deploy to Sites automatically.
+
+The hosted build uses the same card, admin and game components with a Cloudflare Worker in hosting/worker.js and D1 bound as DB. Configure ADMIN_PASSWORD as a runtime secret. Use a Sites checkout with a .openai/hosting.json containing your own project ID and d1 set to DB. After npm ci run node hosting/build.cjs and package .openai/hosting.json, dist/server/index.js and drizzle/ for Sites. The Next.js instructions above are for standalone hosting. Local, standalone and Sites records are independent. Use only links generated in the live dashboard for NFC tags.
