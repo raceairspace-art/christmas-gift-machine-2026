@@ -1,0 +1,7 @@
+node_modules
+.next
+.env*
+.cards*
+work
+attachments
+generated_images
